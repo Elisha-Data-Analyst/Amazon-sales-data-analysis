@@ -1,3 +1,5 @@
+<img width="1920" height="621" alt="amazon sales dashboard" src="https://github.com/user-attachments/assets/242765c9-85da-4173-86be-687aa7038a49" />
+
 # Amazon Homepage Feature Optimization Strategy
 
 ## 🎯 The Business Challenge
