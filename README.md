@@ -1,4 +1,5 @@
-<img width="1920" height="621" alt="amazon sales dashboard" src="https://github.com/user-attachments/assets/242765c9-85da-4173-86be-687aa7038a49" />
+<img width="1352" height="629" alt="amazon sales dashboard" src="https://github.com/user-attachments/assets/83796cb7-6fc9-4728-97f5-6d1d60438582" />
+
 
 # Amazon Sales Platform Performance & Optimization Analysis
 
